@@ -110,4 +110,6 @@ Or maybe in another time.
 
 ### My advice to an incoming Grade 11 Pre-CS learner
 
-> Don't let external pressures touch or change your core. Hold on tight to what you want. Don't be afraid to face judgment on your career choices. You can listen, but you get to CHOOSE what's next.
+> Don't let external pressures touch or change your core. Hold on tight to what you want. Don't be afraid to face judgment on your career choices.
+>
+> **Let them speak, but let your heart decide.**

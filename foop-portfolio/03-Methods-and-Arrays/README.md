@@ -1,6 +1,6 @@
 # Topic 3: Methods and Arrays
 
-## Sample Run [Grade Classification](<foop-portfolio/03-Methods-and-Arrays/Grade Classificiation/Tubeo.java>)
+## Sample Run ([Grade Classification](<Grade Classificiation/Tubeo.java>))
 
 ```text
 How many grades will you input?9

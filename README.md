@@ -102,11 +102,17 @@ All of the programs given were quite medium-easy for me. Instead of wanting to g
 ## Final Reflection
 
 ### Did Pre-CS help me choose my college course?
-Pre-Computer Science cultivated my love for coding. Along with other factors in life, I realize I need not rush things. Facing pressures from all sides — my heart, my brain, and my family — I am sure that I will take a computer-related course. Just not now. Maybe after I graduate from an accounting course, I will pursue what I want.
+While making programs like the Point-of-Sale Performance Task, I realized Pre-Computer Science cultivated my love for coding. Along with other factors in life, I've learned I need not rush things. Although I am facing pressures from all sides — my heart, my brain, and my family — I am sure that I will take a computer-related course.
 
-I love coding, but as the only one my family has hopes for, I hope to pursue what I want after them.
+I want that, just not now.
 
-Or maybe in another time.
+After I graduate from an accounting course, I will pursue what I want.
+
+But as the only one my family has hopes for, I hope to pursue it only after I've done what they hope for.
+
+Hopefully soon.
+
+Or maybe now.
 
 ### My advice to an incoming Grade 11 Pre-CS learner
 

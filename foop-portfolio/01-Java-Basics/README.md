@@ -1,6 +1,6 @@
 # Topic 1: Java Basics
 
-## Sample Run [Samal Day Trip Budget (Hard)](<foop-portfolio/01-Java-Basics/Samal Day Trip Budget (Hard)/Tubeo.java>) 
+## Sample Run ([Samal Day Trip Budget (Hard)](<Samal Day Trip Budget (Hard)/Tubeo.java>))
 
 ```text
 Ian Dominic Tubeo

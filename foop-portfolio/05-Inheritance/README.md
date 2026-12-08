@@ -1,6 +1,6 @@
 # Topic 5: Inheritance
 
-## Sample Run ([School Coop Item (Inheritance)](<foop-portfolio/05-Inheritance/School Coop Item (Inheritance)>))
+## Sample Run ([School Coop Item (Inheritance)](<School Coop Item (Inheritance)>))
 
 ```text
 Barong Tagalog

@@ -1,6 +1,6 @@
 # Topic 4: Classes and Objects
 
-## Sample Run ([School Coop Item](<foop-portfolio/04-Classes-and-Objects/School Coop Item>))
+## Sample Run ([School Coop Item](<School Coop Item>))
 
 ```text
 Ballpen

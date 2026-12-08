@@ -1,6 +1,6 @@
 # Topic 2: Control Structures
 
-## Sample Run [E-Wallet Program](<foop-portfolio/02-Control-Structures/Looping Statements/E-Wallet Program/Tubeo.java>)
+## Sample Run [E-Wallet Program](<foop-portfolio/02-Control-Structures/Looping Statements/E-Wallet Program>)
 
 ```text
 1000.00
